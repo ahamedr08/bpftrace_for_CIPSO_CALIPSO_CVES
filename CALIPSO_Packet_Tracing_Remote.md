@@ -10,15 +10,6 @@ Both servers must be connected to the **same VLAN**.
 - **UDP destination port:** `9999`
 - **CALIPSO DOI:** `1`
 
-### IPv6 Addresses
-
-| Configuration | IPv6 Address |
-|---|---|
-| Source | `fe80::52:8ff:fe0c:6030` |
-| Destination | `fe80::bcf0:80ff:fead:4457` |
-
----
-
 ## 1. Sender Server
 
 ### sender.py
