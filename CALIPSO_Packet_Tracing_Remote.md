@@ -106,7 +106,7 @@ if __name__ == "__main__":
 Replace the MAC address placeholders in `sender.py` with the actual sender and destination MAC addresses.
 
 ```bash
-python3 sender.py fe80::52:8ff:fe0c:6030 fe80::bcf0:80ff:fead:4457 --iface bond0 --port 9999 --doi 1
+python3 sender.py <ipv6_source_ip> <ipv6_destination_ip> --iface bond0 --port 9999 --doi 1
 ```
 
 ---
