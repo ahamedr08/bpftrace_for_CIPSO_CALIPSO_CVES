@@ -123,6 +123,8 @@ pwru --filter-ifname bond0 --output-tuple 'ip6 and src host <ipv6_source_ip> and
 
 ### bpftrace – calipso.bt
 
+Create a file named `calipso.bt`:
+
 ```bpftrace
 #!/usr/bin/env bpftrace
 
@@ -134,6 +136,10 @@ kprobe:ipv6_parse_hopopts
     $s   = *(uint64 *)($p + 16);
     $d   = *(uint64 *)($p + 32);
 
+    /*
+     * Replace the source and destination values below with the
+     * corresponding x86 little-endian 64-bit values for your IPv6 addresses.
+     */
     if ($s == 0x30600cfeff085200 &&
         $d == 0x5744adfeff80f0bc &&
         $p[6] == 0) {
