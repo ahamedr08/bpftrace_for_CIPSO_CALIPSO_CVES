@@ -118,7 +118,7 @@ python3 sender.py <ipv6_source_ip> <ipv6_destination_ip> --iface bond0 --port 99
 Run the following command on the destination server:
 
 ```bash
-pwru --filter-ifname bond0 --output-tuple 'ip6 and src host fe80::52:8ff:fe0c:6030 and dst host fe80::bcf0:80ff:fead:4457'
+pwru --filter-ifname bond0 --output-tuple 'ip6 and src host <ipv6_source_ip> and dst host <ipv6_destination_ip>'
 ```
 
 ### bpftrace – calipso.bt
