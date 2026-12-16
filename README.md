@@ -1,1 +1,3 @@
 # bpftrace_for_CIPSO_CALIPSO_CVES
+
+This repository explains how the Linux kernel handles incoming IPv4 CIPSO and IPv6 CALIPSO packets when the receiving server does not have SELinux enabled and the corresponding CIPSO/CALIPSO configuration. We sent crafted packets containing CIPSO and CALIPSO options to the server and used `bpftrace` to trace the kernel execution path. The objective is to identify which kernel functions are invoked during packet processing, determine whether the options are parsed or validated, and understand how the kernel handles these packets without security-label configuration.
