@@ -46,7 +46,7 @@ Create a file named `cipso_trace.bt` on the destination server.
 /* Identify the target packet */
 /*
 * Replace the source and destination values below with the
-* corresponding x86 little-endian 64-bit values for your IPv4 addresses.
+* corresponding x86 little-endian values for your IPv4 addresses.
 */
 kprobe:ip_options_compile
 {
